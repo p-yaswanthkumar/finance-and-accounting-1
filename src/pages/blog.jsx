@@ -13,7 +13,7 @@ import quizblog from '../assets/blogquiz.webp';
 
 // HERO SECTION
 const HeroSection = ({ theme }) => (
-  <section className={`relative min-h-[400px] mb-20 h-screen md:h-[500px] lg:h-[600px] w-full flex items-center justify-center overflow-hidden ${theme === 'dark' ? 'text-white' : ''}`}>
+  <section className={`relative min-h-screen mb-20 h-screen md:h-screen lg:h-screen w-full flex items-center justify-center overflow-hidden ${theme === 'dark' ? 'text-white' : ''}`}>
     {/* Hero Video Background */}
     <div className="absolute inset-0 z-0">
       <video
